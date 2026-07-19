@@ -1,4 +1,3 @@
-
 Personal Introduction Program
 Week 1 Project - Python Basics
 Author: Neha Sunkad (Ammu)
